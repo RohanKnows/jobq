@@ -1,0 +1,13 @@
+[project]
+name = "jobq"
+version = "0.1.0"
+description = "Durable background job queue on SQLite"
+requires-python = ">=3.10"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "E731", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
